@@ -1,0 +1,28 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: rgba(0,0,0,0.3);
+  z-index: 100;
+}
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    cursor: pointer;
+}
+
+.nav-links li:hover {
+  color: #ff3d00;
+}
+.search {
+  padding: 10px;
+  border-radius: 25px;
+}
+
+.search:focus {
+  width: 250px;
+}

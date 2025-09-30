@@ -1,0 +1,23 @@
+.movies-section{
+padding: 40px;
+}
+
+.movies-list{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 50px;
+}
+
+.movie {
+  transition: transform 0.3s, box-shadow 0.3s;
+
+} 
+.movie:hover {
+  transform: translateY(-10px);
+  color: #ff3d00;
+}
+
+.movie-img{
+width: 100%;
+display: block;
+}
